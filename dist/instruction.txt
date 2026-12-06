@@ -11,10 +11,10 @@ Bu kart
   instruction.txt                bu dosya
 
 Fieldwatch.apk dosyasının SHA-256 özeti:
-  0c415daea96f056d8cab71607b01f63bee7932b7ff774bcbe93845146d0624b4
+  0D0C86885A325B8F6155B19718C4C0F2E7362D6D57F32A0940EC8163262567F2
 
-İmzalama sertifikası SHA-256 özeti (Off Grid Pete LLC):
-  72f0da99823cdcb7a72b075a148a59cc3f01839734270f1ea59d597bd6732609
+İmzalama sertifikası SHA-256 özeti (Android Debug):
+  d11b531da552df962a119a4fde38734de5d1db3db78d0495b1d859e9e2dd3d44
 
 Fieldwatch deneysel bir yazılımdır. Kullanım riski size aittir. Takipçilerin veya
 diğer cihazların bulunacağını garanti etmez. Her telefonun bu uygulamanın
